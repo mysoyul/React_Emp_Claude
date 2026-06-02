@@ -1,0 +1,10 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - link "EmpManager" [ref=e5] [cursor=pointer]:
+      - /url: /
+    - link "Departments" [active] [ref=e6] [cursor=pointer]:
+      - /url: /departments
+    - link "Employees" [ref=e7] [cursor=pointer]:
+      - /url: /employees
+  - main [ref=e8]:
+    - heading "부서 목록" [level=1] [ref=e10]

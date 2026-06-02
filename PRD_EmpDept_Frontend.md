@@ -563,8 +563,8 @@ export default useEmployeeStore;
 ```
 
 **✅ Phase 6 완료 기준:**
-- 파일에 문법 오류 없이 저장된다
-- `npm run dev` 실행 시 콘솔 오류가 없다
+- [x] 파일에 문법 오류 없이 저장된다
+- [x] `npm run dev` 실행 시 콘솔 오류가 없다
 
 ---
 
@@ -665,9 +665,9 @@ export default App;
 ```
 
 **✅ Phase 7 완료 기준:**
-- NavBar의 링크 클릭 시 URL이 변경된다
-- 각 URL에서 해당 임시 페이지 제목이 보인다
-- 새로고침(F5) 시 현재 페이지가 유지된다
+- [x] NavBar의 링크 클릭 시 URL이 변경된다
+- [x] 각 URL에서 해당 임시 페이지 제목이 보인다
+- [x] 새로고침(F5) 시 현재 페이지가 유지된다
 
 ---
 

@@ -50,6 +50,7 @@ React 19 · Vite 8 · Zustand 5 · React Router v7 · Tailwind CSS v4 · Axios 1
 - `src/api/axiosInstance.js` — 공통 Axios 인스턴스 (`baseURL: http://localhost:8080/api`)
 - `src/api/departmentApi.js` / `src/api/employeeApi.js` — 순수 API 함수, Axios Promise를 그대로 반환
 - `src/store/departmentStore.js` / `src/store/employeeStore.js` — Zustand 스토어; API 함수 호출 후 상태 업데이트, `isLoading`·`error` 노출
+- **Zustand v5 주의**: 컴포넌트에서 여러 상태를 동시에 구독할 때 `useShallow` 필수 (`import { useShallow } from 'zustand/shallow'`)
 
 ### 라우팅
 `createBrowserRouter`를 사용한 React Router v7입니다. 모든 페이지는 `<Outlet>`을 렌더링하는 `<Layout>` 컴포넌트 아래에 중첩됩니다. `DepartmentFormPage`와 `EmployeeFormPage`는 각각 등록(`/new`)과 수정(`/:id/edit`) 모드를 모두 처리하며, `useParams().id` 유무로 모드를 구분합니다.
